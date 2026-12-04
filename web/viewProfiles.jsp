@@ -142,7 +142,9 @@
 
             <%-- Return to the profile submission form --%>
             <a href="index.html" class="back-btn-full">Back to Form</a>
-
+            
+            <%-- View all student profiles stored in the database --%>
+            <a href="ViewProfileServlet" class="back-btn-full">View All Profiles</a>
         </div>
 
     </body>
